@@ -1,0 +1,11 @@
+﻿{
+  "language": "en",
+  "segments": [
+    {
+      "id": 0,
+      "start": 1.15,
+      "end": 4.6,
+      "text": " Line one — café check\r\nLine two keeps spacing\r\nLine three finishes cleanly "
+    }
+  ]
+}

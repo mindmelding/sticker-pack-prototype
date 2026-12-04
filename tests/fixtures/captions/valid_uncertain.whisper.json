@@ -1,0 +1,23 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.5,
+      "text": " Clear opening line.",
+      "avg_logprob": -0.2,
+      "no_speech_prob": 0.05,
+      "compression_ratio": 1.1
+    },
+    {
+      "id": 1,
+      "start": 2.0,
+      "end": 4.5,
+      "text": " Overlapping reply [inaudible] at the end.",
+      "avg_logprob": -1.45,
+      "no_speech_prob": 0.78,
+      "compression_ratio": 2.85
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+WEBVTT - Synthetic equivalent fixture
+
+NOTE
+Synthetic comment block for parser coverage.
+
+cue-1
+00:00.500 --> 00:03.250 align:center
+<v Host>Welcome to the synthetic studio check.</v>
+
+cue-2
+00:00:03.500 --> 00:00:07.800
+<v Guest>First line of the reaction.
+Second line stays intact.</v>
+
+00:00:08.200 --> 00:00:11.050 line:90%
+Note: 10:30 check-in works for everyone.

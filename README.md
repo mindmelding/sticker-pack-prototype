@@ -33,3 +33,7 @@ Before distributing any URL, require invite-only identity-based access over HTTP
 ## Creator and pack data contract
 
 See [the data contract](docs/data-contract.md). Run `python3 -m unittest discover -s tests` to verify the synthetic examples and release eligibility checks.
+
+## Caption import
+
+See [caption import](docs/caption-import.md) for authorized local inputs and the synthetic fixtures.
