@@ -1,0 +1,30 @@
+{
+  "creators": [
+    {
+      "id": "cr_synth-amber",
+      "display_name": "Synthetic Amber",
+      "opt_in": {
+        "status": "opted_in",
+        "recorded_at": "2025-03-01T12:00:00Z",
+        "evidence_ref": "private://synthetic/opt-in/amber"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "src_synth-amber-a",
+      "creator_id": "cr_synth-amber",
+      "kind": "video",
+      "private_ref": "private://synthetic/source/amber-a",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "sticker_pack"
+        ],
+        "granted_at": "2025-03-01T12:00:00Z",
+        "evidence_ref": "private://synthetic/permissions/amber-a"
+      },
+      "duration_s": 30
+    }
+  ]
+}

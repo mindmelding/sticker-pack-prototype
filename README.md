@@ -45,3 +45,7 @@ See [community import](docs/community-import.md) for approved offline metadata i
 ## Candidate lead ranking
 
 See [sticker lead ranking](docs/lead-ranking.md) for evidence-based review and the synthetic benchmark.
+
+## Local editorial review
+
+See [editorial review](docs/editorial-review.md) for the synthetic review workflow and approval gate.
