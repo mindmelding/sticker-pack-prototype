@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "creators": [
+    {
+      "id": "cr_synth-amber",
+      "display_name": "Synthetic Amber",
+      "opt_in": {
+        "status": "pending"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "src_synth-amber-a",
+      "creator_id": "cr_synth-amber",
+      "kind": "video",
+      "private_ref": "private://synthetic/source/amber-a",
+      "permission": {
+        "status": "pending"
+      },
+      "duration_s": 30
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand_synth-sparks",
+      "creator_id": "cr_synth-amber",
+      "title": "Spark stack",
+      "status": "proposed",
+      "evidence": [
+        {
+          "source_id": "src_synth-amber-a",
+          "start_s": 0.0,
+          "end_s": 1.0
+        }
+      ],
+      "x_lead_id": "lead_b97481710f018d2dd476afac"
+    }
+  ],
+  "artwork_revisions": [],
+  "approvals": [],
+  "packs": []
+}
