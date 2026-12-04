@@ -1,0 +1,308 @@
+{
+  "$schema": "../schema/sticker-data.schema.json",
+  "schema_version": "1.0",
+  "creators": [
+    {
+      "id": "cr_ember-fox",
+      "display_name": "Ember Fox (synthetic)",
+      "opt_in": {
+        "status": "opted_in",
+        "recorded_at": "2025-01-10T12:00:00Z",
+        "evidence_ref": "private://optin/cr_ember-fox"
+      }
+    },
+    {
+      "id": "cr_juniper-lane",
+      "display_name": "Juniper Lane (synthetic)",
+      "opt_in": {
+        "status": "opted_in",
+        "recorded_at": "2025-01-10T12:00:00Z",
+        "evidence_ref": "private://optin/cr_juniper-lane"
+      }
+    },
+    {
+      "id": "cr_pending-pal",
+      "display_name": "Pending Pal (synthetic)",
+      "opt_in": {
+        "status": "pending"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "src_ember-video-1",
+      "creator_id": "cr_ember-fox",
+      "kind": "video",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "sticker_pack"
+        ],
+        "granted_at": "2025-01-12T09:00:00Z",
+        "expires_at": "2099-01-01T00:00:00Z",
+        "evidence_ref": "private://permissions/ember-1"
+      },
+      "url": "https://example.invalid/videos/ember-1",
+      "captured_at": "2025-01-11T08:00:00Z",
+      "duration_s": 600
+    },
+    {
+      "id": "src_juniper-stream-1",
+      "creator_id": "cr_juniper-lane",
+      "kind": "stream",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "sticker_pack"
+        ],
+        "granted_at": "2025-01-12T09:00:00Z",
+        "expires_at": "2099-01-01T00:00:00Z",
+        "evidence_ref": "private://permissions/juniper-1"
+      },
+      "private_ref": "private://sources/juniper-stream-1",
+      "duration_s": 3600
+    },
+    {
+      "id": "src_juniper-post-1",
+      "creator_id": "cr_juniper-lane",
+      "kind": "post",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "sticker_pack"
+        ],
+        "granted_at": "2025-01-12T09:00:00Z",
+        "expires_at": "2099-01-01T00:00:00Z",
+        "evidence_ref": "private://permissions/juniper-2"
+      },
+      "url": "https://example.invalid/posts/42"
+    },
+    {
+      "id": "src_pal-video-1",
+      "creator_id": "cr_pending-pal",
+      "kind": "video",
+      "permission": {
+        "status": "pending"
+      },
+      "url": "https://example.invalid/videos/pal-1"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand_ember-wave",
+      "creator_id": "cr_ember-fox",
+      "title": "Ember waves",
+      "status": "selected",
+      "evidence": [
+        {
+          "source_id": "src_ember-video-1",
+          "start_s": 12.5,
+          "end_s": 15
+        }
+      ]
+    },
+    {
+      "id": "cand_ember-laugh",
+      "creator_id": "cr_ember-fox",
+      "title": "Ember laughs",
+      "status": "selected",
+      "evidence": [
+        {
+          "source_id": "src_ember-video-1",
+          "start_s": 200,
+          "end_s": 204
+        }
+      ]
+    },
+    {
+      "id": "cand_juniper-shrug",
+      "creator_id": "cr_juniper-lane",
+      "title": "Juniper shrugs",
+      "status": "selected",
+      "evidence": [
+        {
+          "source_id": "src_juniper-stream-1",
+          "start_s": 1800,
+          "end_s": 1803
+        },
+        {
+          "source_id": "src_juniper-post-1"
+        }
+      ]
+    },
+    {
+      "id": "cand_pal-hello",
+      "creator_id": "cr_pending-pal",
+      "title": "Pal says hello",
+      "status": "proposed",
+      "evidence": [
+        {
+          "source_id": "src_pal-video-1",
+          "start_s": 1,
+          "end_s": 3
+        }
+      ]
+    }
+  ],
+  "artwork_revisions": [
+    {
+      "id": "art_ember-wave-r1",
+      "candidate_id": "cand_ember-wave",
+      "revision": 1,
+      "sha256": "138681f4db02c21eb7b56eed5a7825796268dffec64b49e0c4f111a3e3e3824b",
+      "file_ref": "private://art/art_ember-wave-r1.png",
+      "created_at": "2025-02-01T10:00:00Z"
+    },
+    {
+      "id": "art_ember-wave-r2",
+      "candidate_id": "cand_ember-wave",
+      "revision": 2,
+      "sha256": "8c51875321a20a8226b00da4c1c65a34fda335903a38edefe3b1949f4f9593ea",
+      "file_ref": "private://art/art_ember-wave-r2.png",
+      "created_at": "2025-02-05T10:00:00Z"
+    },
+    {
+      "id": "art_ember-laugh-r1",
+      "candidate_id": "cand_ember-laugh",
+      "revision": 1,
+      "sha256": "5008ee3809486250286fc91e5ff652fa9d6c66790afbe3b205a71b3a996056fc",
+      "file_ref": "private://art/art_ember-laugh-r1.png",
+      "created_at": "2025-02-01T10:00:00Z"
+    },
+    {
+      "id": "art_juniper-shrug-r1",
+      "candidate_id": "cand_juniper-shrug",
+      "revision": 1,
+      "sha256": "1162def83a6cbbf43ed4ae4cab647bbe7b798650321c9b75252bc7f245e13dae",
+      "file_ref": "private://art/art_juniper-shrug-r1.png",
+      "created_at": "2025-02-01T10:00:00Z"
+    },
+    {
+      "id": "art_pal-hello-r1",
+      "candidate_id": "cand_pal-hello",
+      "revision": 1,
+      "sha256": "e94c1fcdb5e0423b2217ee23977da42e52bd0ef3bff9da9355c2c4a96416eb5d",
+      "file_ref": "private://art/art_pal-hello-r1.png",
+      "created_at": "2025-02-01T10:00:00Z"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "apr_ember-wave-r1-ed",
+      "artwork_revision_id": "art_ember-wave-r1",
+      "type": "editor",
+      "decision": "approved",
+      "approver": "ed-ana",
+      "decided_at": "2025-02-02T10:00:00Z",
+      "evidence_ref": "private://approvals/apr_ember-wave-r1-ed"
+    },
+    {
+      "id": "apr_ember-wave-r2-ed",
+      "artwork_revision_id": "art_ember-wave-r2",
+      "type": "editor",
+      "decision": "approved",
+      "approver": "ed-ana",
+      "decided_at": "2025-02-06T10:00:00Z",
+      "evidence_ref": "private://approvals/apr_ember-wave-r2-ed"
+    },
+    {
+      "id": "apr_ember-wave-r2-di",
+      "artwork_revision_id": "art_ember-wave-r2",
+      "type": "distribution",
+      "decision": "approved",
+      "approver": "rel-bo",
+      "decided_at": "2025-02-07T10:00:00Z",
+      "evidence_ref": "private://approvals/apr_ember-wave-r2-di"
+    },
+    {
+      "id": "apr_ember-laugh-r1-ed",
+      "artwork_revision_id": "art_ember-laugh-r1",
+      "type": "editor",
+      "decision": "approved",
+      "approver": "ed-ana",
+      "decided_at": "2025-02-02T10:00:00Z",
+      "evidence_ref": "private://approvals/apr_ember-laugh-r1-ed"
+    },
+    {
+      "id": "apr_ember-laugh-r1-di",
+      "artwork_revision_id": "art_ember-laugh-r1",
+      "type": "distribution",
+      "decision": "approved",
+      "approver": "rel-bo",
+      "decided_at": "2025-02-03T10:00:00Z",
+      "evidence_ref": "private://approvals/apr_ember-laugh-r1-di"
+    },
+    {
+      "id": "apr_juniper-shrug-r1-ed",
+      "artwork_revision_id": "art_juniper-shrug-r1",
+      "type": "editor",
+      "decision": "approved",
+      "approver": "ed-cy",
+      "decided_at": "2025-02-02T10:00:00Z",
+      "evidence_ref": "private://approvals/apr_juniper-shrug-r1-ed"
+    },
+    {
+      "id": "apr_juniper-shrug-r1-di",
+      "artwork_revision_id": "art_juniper-shrug-r1",
+      "type": "distribution",
+      "decision": "approved",
+      "approver": "rel-bo",
+      "decided_at": "2025-02-03T10:00:00Z",
+      "evidence_ref": "private://approvals/apr_juniper-shrug-r1-di"
+    }
+  ],
+  "packs": [
+    {
+      "id": "pack_ember-vol1",
+      "creator_id": "cr_ember-fox",
+      "title": "Ember Vol. 1 (synthetic)",
+      "items": [
+        {
+          "position": 1,
+          "candidate_id": "cand_ember-wave",
+          "artwork_revision_id": "art_ember-wave-r2"
+        },
+        {
+          "position": 2,
+          "candidate_id": "cand_ember-laugh",
+          "artwork_revision_id": "art_ember-laugh-r1"
+        }
+      ],
+      "release": {
+        "state": "exported",
+        "export_id": "exp_ember-vol1-a",
+        "exported_at": "2025-03-01T00:00:00Z"
+      }
+    },
+    {
+      "id": "pack_juniper-vol1",
+      "creator_id": "cr_juniper-lane",
+      "title": "Juniper Vol. 1 (synthetic)",
+      "items": [
+        {
+          "position": 1,
+          "candidate_id": "cand_juniper-shrug",
+          "artwork_revision_id": "art_juniper-shrug-r1"
+        }
+      ],
+      "release": {
+        "state": "ready_for_export"
+      }
+    },
+    {
+      "id": "pack_pal-draft",
+      "creator_id": "cr_pending-pal",
+      "title": "Pal draft (synthetic)",
+      "items": [
+        {
+          "position": 1,
+          "candidate_id": "cand_pal-hello",
+          "artwork_revision_id": "art_pal-hello-r1"
+        }
+      ],
+      "release": {
+        "state": "draft"
+      }
+    }
+  ]
+}

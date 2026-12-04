@@ -29,3 +29,7 @@ Open <http://127.0.0.1:8000/> in a browser on the **same machine**. Stop the ser
 Leave hosting off unless the coordinator approves an authenticated host and verifies it before sharing. A human with the necessary repo/org and hosting rights must grant Theo and other approved reviewers access, and may have to approve/install a narrowly scoped hosting app if the selected host needs one. Prefer supplying only the reviewed `dist/` files without granting access to the repository. Do not enable automatic deployment or provide the host with unpublished material for this workflow.
 
 Before distributing any URL, require invite-only identity-based access over HTTPS (not an unlisted link). Using a fresh signed-out client and an uninvited account, verify denial or a login redirect with no preview content for `/`, `/index.html`, `/styles.css`, and any alternate deployment, CDN or origin URL. Confirm an invited account can load both page and stylesheet. If an origin cannot be checked or protected, any file leaks, or access cannot be verified, disable the deployment and fall back to localhost. Record the tested commit, access checks and reviewer list privately; revoke access or remove the deployment at the end of review. No hosted preview is configured by this starter.
+
+## Creator and pack data contract
+
+See [the data contract](docs/data-contract.md). Run `python3 -m unittest discover -s tests` to verify the synthetic examples and release eligibility checks.

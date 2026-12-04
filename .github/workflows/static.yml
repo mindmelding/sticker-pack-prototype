@@ -35,3 +35,4 @@ jobs:
           python3 --version
           python3 site_tool.py build
           python3 site_tool.py check
+          python3 -m unittest discover -s tests -v
