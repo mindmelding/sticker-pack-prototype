@@ -1,0 +1,397 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2030-01-15T00:00:00Z",
+  "sources": [
+    {
+      "id": "src_synth-amber-a",
+      "creator_id": "cr_synth-amber",
+      "kind": "video",
+      "private_ref": "private://synthetic/source/amber-a",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "preview_only"
+        ],
+        "evidence_ref": "private://synthetic/permission/amber-a",
+        "granted_at": "2030-01-01T00:00:00Z"
+      },
+      "duration_s": 30
+    },
+    {
+      "id": "src_synth-amber-a-clip",
+      "creator_id": "cr_synth-amber",
+      "kind": "video",
+      "private_ref": "private://synthetic/source/amber-a-clip",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "preview_only"
+        ],
+        "evidence_ref": "private://synthetic/permission/amber-a-clip",
+        "granted_at": "2030-01-01T00:00:00Z"
+      },
+      "duration_s": 30
+    },
+    {
+      "id": "src_synth-amber-b",
+      "creator_id": "cr_synth-amber",
+      "kind": "video",
+      "private_ref": "private://synthetic/source/amber-b",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "preview_only"
+        ],
+        "evidence_ref": "private://synthetic/permission/amber-b",
+        "granted_at": "2030-01-01T00:00:00Z"
+      },
+      "duration_s": 30
+    },
+    {
+      "id": "src_synth-amber-c",
+      "creator_id": "cr_synth-amber",
+      "kind": "video",
+      "private_ref": "private://synthetic/source/amber-c",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "preview_only"
+        ],
+        "evidence_ref": "private://synthetic/permission/amber-c",
+        "granted_at": "2030-01-01T00:00:00Z"
+      },
+      "duration_s": 30
+    },
+    {
+      "id": "src_synth-cobalt-a",
+      "creator_id": "cr_synth-cobalt",
+      "kind": "video",
+      "private_ref": "private://synthetic/source/cobalt-a",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "preview_only"
+        ],
+        "evidence_ref": "private://synthetic/permission/cobalt-a",
+        "granted_at": "2030-01-01T00:00:00Z"
+      },
+      "duration_s": 30
+    },
+    {
+      "id": "src_synth-cobalt-b",
+      "creator_id": "cr_synth-cobalt",
+      "kind": "video",
+      "private_ref": "private://synthetic/source/cobalt-b",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "preview_only"
+        ],
+        "evidence_ref": "private://synthetic/permission/cobalt-b",
+        "granted_at": "2030-01-01T00:00:00Z"
+      },
+      "duration_s": 30
+    },
+    {
+      "id": "src_synth-amber-thread-a",
+      "creator_id": "cr_synth-amber",
+      "kind": "post",
+      "private_ref": "private://synthetic/source/amber-thread-a",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "preview_only"
+        ],
+        "evidence_ref": "private://synthetic/permission/amber-thread-a",
+        "granted_at": "2030-01-01T00:00:00Z"
+      },
+      "x_community": {
+        "source_type": "community_approved_export",
+        "provider": "mockforum",
+        "text_included": false,
+        "topic_id": "amber-topic-one"
+      }
+    },
+    {
+      "id": "src_synth-amber-thread-b",
+      "creator_id": "cr_synth-amber",
+      "kind": "post",
+      "private_ref": "private://synthetic/source/amber-thread-b",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "preview_only"
+        ],
+        "evidence_ref": "private://synthetic/permission/amber-thread-b",
+        "granted_at": "2030-01-01T00:00:00Z"
+      },
+      "x_community": {
+        "source_type": "community_approved_export",
+        "provider": "mockforum",
+        "text_included": false,
+        "topic_id": "amber-topic-two"
+      }
+    },
+    {
+      "id": "src_synth-cobalt-thread-a",
+      "creator_id": "cr_synth-cobalt",
+      "kind": "post",
+      "private_ref": "private://synthetic/source/cobalt-thread-a",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "preview_only"
+        ],
+        "evidence_ref": "private://synthetic/permission/cobalt-thread-a",
+        "granted_at": "2030-01-01T00:00:00Z"
+      },
+      "x_community": {
+        "source_type": "community_approved_export",
+        "provider": "mockforum",
+        "text_included": false,
+        "topic_id": "cobalt-topic-one"
+      }
+    },
+    {
+      "id": "src_synth-cobalt-thread-b",
+      "creator_id": "cr_synth-cobalt",
+      "kind": "post",
+      "private_ref": "private://synthetic/source/cobalt-thread-b",
+      "permission": {
+        "status": "granted",
+        "scope": [
+          "preview_only"
+        ],
+        "evidence_ref": "private://synthetic/permission/cobalt-thread-b",
+        "granted_at": "2030-01-01T00:00:00Z"
+      },
+      "x_community": {
+        "source_type": "community_approved_export",
+        "provider": "mockforum",
+        "text_included": false,
+        "topic_id": "cobalt-topic-two"
+      }
+    }
+  ],
+  "episode_lineages": [
+    {"source_id": "src_synth-amber-a", "lineage_id": "ep-amber-a", "review_ref": "private://synthetic/review/amber-a"},
+    {"source_id": "src_synth-amber-a-clip", "lineage_id": "ep-amber-a", "review_ref": "private://synthetic/review/amber-a-clip"},
+    {"source_id": "src_synth-amber-b", "lineage_id": "ep-amber-b", "review_ref": "private://synthetic/review/amber-b"},
+    {"source_id": "src_synth-amber-c", "lineage_id": "ep-amber-c", "review_ref": "private://synthetic/review/amber-c"},
+    {"source_id": "src_synth-cobalt-a", "lineage_id": "ep-cobalt-a", "review_ref": "private://synthetic/review/cobalt-a"},
+    {"source_id": "src_synth-cobalt-b", "lineage_id": "ep-cobalt-b", "review_ref": "private://synthetic/review/cobalt-b"}
+  ],
+  "captions": [
+    {
+      "document": {
+        "schema_version": "1.0",
+        "source_id": "src_synth-amber-a",
+        "provenance": {
+          "input_format": "whisper_json",
+          "input_sha256": "e2ab5ed378844c47d2dbb9caca0beb08616e7b04294c1e6f60c69d2f39d5a3d2",
+          "input_ref": "private://synthetic/caption/amber-a",
+          "byte_order_mark": false,
+          "source_metadata": {},
+          "importer_version": "1.0"
+        },
+        "segments": [
+          {"segment_id": "seg_6f1208aedb4f", "start_ms": 0, "end_ms": 1000, "text": "Stack the sparks!", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_e3eb787b3c19", "start_ms": 2000, "end_ms": 3000, "text": "Okay, console.", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_32bcfc9f0fa5", "start_ms": 4000, "end_ms": 5000, "text": "Okay, console.", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_5a5951e56310", "start_ms": 6000, "end_ms": 7000, "text": "Okay, console.", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_627b5fe97599", "start_ms": 8000, "end_ms": 9000, "text": "Okay, console.", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_ee6c0ffa7f32", "start_ms": 10000, "end_ms": 11000, "text": "Battery report", "speaker": null, "review_flags": []}
+        ],
+        "summary": {
+          "segment_count": 6,
+          "flagged_segment_count": 0,
+          "duration_ms": 11000
+        }
+      },
+      "creator_segments": [
+        {"segment_id": "seg_6f1208aedb4f"},
+        {"segment_id": "seg_e3eb787b3c19"},
+        {"segment_id": "seg_32bcfc9f0fa5"},
+        {"segment_id": "seg_5a5951e56310"},
+        {"segment_id": "seg_627b5fe97599"},
+        {"segment_id": "seg_ee6c0ffa7f32"}
+      ],
+      "review_ref": "private://synthetic/attribution/amber-a"
+    },
+    {
+      "document": {
+        "schema_version": "1.0",
+        "source_id": "src_synth-amber-a-clip",
+        "provenance": {
+          "input_format": "whisper_json",
+          "input_sha256": "2bed1af4737eabd80905ddfee9ccd0624841277f10a8c3e192ec224bad106fd0",
+          "input_ref": "private://synthetic/caption/amber-a-clip",
+          "byte_order_mark": false,
+          "source_metadata": {},
+          "importer_version": "1.0"
+        },
+        "segments": [
+          {"segment_id": "seg_dd3df72c7e8f", "start_ms": 0, "end_ms": 1000, "text": "Stack the sparks", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_fe1f414abecc", "start_ms": 2000, "end_ms": 3000, "text": "Okay, console.", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_e31d2bdbc4e4", "start_ms": 4000, "end_ms": 5000, "text": "Okay, console.", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_0462d86245b2", "start_ms": 6000, "end_ms": 7000, "text": "Okay, console.", "speaker": null, "review_flags": []}
+        ],
+        "summary": {
+          "segment_count": 4,
+          "flagged_segment_count": 0,
+          "duration_ms": 7000
+        }
+      },
+      "creator_segments": [
+        {"segment_id": "seg_dd3df72c7e8f"},
+        {"segment_id": "seg_fe1f414abecc"},
+        {"segment_id": "seg_e31d2bdbc4e4"},
+        {"segment_id": "seg_0462d86245b2"}
+      ],
+      "review_ref": "private://synthetic/attribution/amber-a-clip"
+    },
+    {
+      "document": {
+        "schema_version": "1.0",
+        "source_id": "src_synth-amber-b",
+        "provenance": {
+          "input_format": "whisper_json",
+          "input_sha256": "21f70d19a96bf85bae3f21d2c0aecf0ab9813f31ff1e79b704d1ca3c6c723495",
+          "input_ref": "private://synthetic/caption/amber-b",
+          "byte_order_mark": false,
+          "source_metadata": {},
+          "importer_version": "1.0"
+        },
+        "segments": [
+          {"segment_id": "seg_6dfdb72c020c", "start_ms": 0, "end_ms": 1000, "text": "STACK THE SPARKS", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_1603d8f3fd05", "start_ms": 2000, "end_ms": 3000, "text": "Battery report", "speaker": null, "review_flags": []}
+        ],
+        "summary": {
+          "segment_count": 2,
+          "flagged_segment_count": 0,
+          "duration_ms": 3000
+        }
+      },
+      "creator_segments": [
+        {"segment_id": "seg_6dfdb72c020c"},
+        {"segment_id": "seg_1603d8f3fd05"}
+      ],
+      "review_ref": "private://synthetic/attribution/amber-b"
+    },
+    {
+      "document": {
+        "schema_version": "1.0",
+        "source_id": "src_synth-amber-c",
+        "provenance": {
+          "input_format": "whisper_json",
+          "input_sha256": "cb78282bb041d8e6d1a36fdf0939db9bc3e00c1d53e6685035ba2e35355b6cec",
+          "input_ref": "private://synthetic/caption/amber-c",
+          "byte_order_mark": false,
+          "source_metadata": {},
+          "importer_version": "1.0"
+        },
+        "segments": [
+          {"segment_id": "seg_8695738e5d25", "start_ms": 0, "end_ms": 1000, "text": "Stack those sparks.", "speaker": null, "review_flags": []}
+        ],
+        "summary": {
+          "segment_count": 1,
+          "flagged_segment_count": 0,
+          "duration_ms": 1000
+        }
+      },
+      "creator_segments": [
+        {"segment_id": "seg_8695738e5d25"}
+      ],
+      "review_ref": "private://synthetic/attribution/amber-c"
+    },
+    {
+      "document": {
+        "schema_version": "1.0",
+        "source_id": "src_synth-cobalt-a",
+        "provenance": {
+          "input_format": "whisper_json",
+          "input_sha256": "efbe456b9e167ec6dbd2ddc60bab2999e1e6e6703de79e79ae8a0bae3494cea0",
+          "input_ref": "private://synthetic/caption/cobalt-a",
+          "byte_order_mark": false,
+          "source_metadata": {},
+          "importer_version": "1.0"
+        },
+        "segments": [
+          {"segment_id": "seg_540b50fc1dfd", "start_ms": 0, "end_ms": 1000, "text": "Stamp that orbit!", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_5a82e89914e7", "start_ms": 2000, "end_ms": 3000, "text": "Continue please", "speaker": null, "review_flags": []},
+          {"segment_id": "seg_e0d04db6dedc", "start_ms": 4000, "end_ms": 5000, "text": "Continue please", "speaker": null, "review_flags": []}
+        ],
+        "summary": {
+          "segment_count": 3,
+          "flagged_segment_count": 0,
+          "duration_ms": 5000
+        }
+      },
+      "creator_segments": [
+        {"segment_id": "seg_540b50fc1dfd"},
+        {"segment_id": "seg_5a82e89914e7"},
+        {"segment_id": "seg_e0d04db6dedc"}
+      ],
+      "review_ref": "private://synthetic/attribution/cobalt-a"
+    },
+    {
+      "document": {
+        "schema_version": "1.0",
+        "source_id": "src_synth-cobalt-b",
+        "provenance": {
+          "input_format": "whisper_json",
+          "input_sha256": "41f7859d612e9cab755285bb2e0175737cbd11a97220306d8b064aca4815662c",
+          "input_ref": "private://synthetic/caption/cobalt-b",
+          "byte_order_mark": false,
+          "source_metadata": {},
+          "importer_version": "1.0"
+        },
+        "segments": [
+          {"segment_id": "seg_bdd298c061ca", "start_ms": 0, "end_ms": 1000, "text": "Stamp that orbit.", "speaker": null, "review_flags": []}
+        ],
+        "summary": {
+          "segment_count": 1,
+          "flagged_segment_count": 0,
+          "duration_ms": 1000
+        }
+      },
+      "creator_segments": [
+        {"segment_id": "seg_bdd298c061ca"}
+      ],
+      "review_ref": "private://synthetic/attribution/cobalt-b"
+    }
+  ],
+  "observations": [
+    {"source_id": "src_synth-amber-a", "kind": "visual_moment", "text": "Pocket salute", "observation_ref": "private://synthetic/observation/obs-00", "start_ms": 20000, "end_ms": 20900},
+    {"source_id": "src_synth-amber-b", "kind": "visual_moment", "text": "POCKET SALUTE!", "observation_ref": "private://synthetic/observation/obs-01", "start_ms": 21000, "end_ms": 21900},
+    {"source_id": "src_synth-amber-a-clip", "kind": "visual_moment", "text": "Generic shrug", "observation_ref": "private://synthetic/observation/obs-02", "start_ms": 22000, "end_ms": 22900},
+    {"source_id": "src_synth-amber-a-clip", "kind": "visual_moment", "text": "Generic shrug", "observation_ref": "private://synthetic/observation/obs-03", "start_ms": 23000, "end_ms": 23900},
+    {"source_id": "src_synth-cobalt-a", "kind": "visual_moment", "text": "Toggle crown", "observation_ref": "private://synthetic/observation/obs-04", "start_ms": 24000, "end_ms": 24900, "review_flags": ["partly_obscured"]},
+    {"source_id": "src_synth-cobalt-b", "kind": "visual_moment", "text": "Toggle crown", "observation_ref": "private://synthetic/observation/obs-05", "start_ms": 20000, "end_ms": 20900},
+    {"source_id": "src_synth-cobalt-b", "kind": "visual_moment", "text": "Fold-out moon badge", "observation_ref": "private://synthetic/observation/obs-06", "start_ms": 21000, "end_ms": 21900},
+    {"source_id": "src_synth-amber-thread-a", "kind": "community_language", "text": "Relay squirrels", "observation_ref": "private://synthetic/observation/obs-07"},
+    {"source_id": "src_synth-amber-thread-a", "kind": "community_language", "text": "Page loaded", "observation_ref": "private://synthetic/observation/obs-08"},
+    {"source_id": "src_synth-amber-thread-a", "kind": "community_language", "text": "Page loaded", "observation_ref": "private://synthetic/observation/obs-09"},
+    {"source_id": "src_synth-amber-thread-a", "kind": "community_language", "text": "Page loaded", "observation_ref": "private://synthetic/observation/obs-10"},
+    {"source_id": "src_synth-amber-thread-a", "kind": "community_language", "text": "Page loaded", "observation_ref": "private://synthetic/observation/obs-11"},
+    {"source_id": "src_synth-amber-thread-a", "kind": "community_language", "text": "Page loaded", "observation_ref": "private://synthetic/observation/obs-12"},
+    {"source_id": "src_synth-amber-thread-a", "kind": "community_language", "text": "Stack the sparks", "observation_ref": "private://synthetic/observation/obs-13"},
+    {"source_id": "src_synth-amber-thread-b", "kind": "community_language", "text": "Relay squirrels!", "observation_ref": "private://synthetic/observation/obs-14"},
+    {"source_id": "src_synth-cobalt-thread-a", "kind": "community_language", "text": "Spacer parade", "observation_ref": "private://synthetic/observation/obs-15"},
+    {"source_id": "src_synth-cobalt-thread-a", "kind": "community_language", "text": "Fine, thanks", "observation_ref": "private://synthetic/observation/obs-16"},
+    {"source_id": "src_synth-cobalt-thread-a", "kind": "community_language", "text": "Fine, thanks", "observation_ref": "private://synthetic/observation/obs-17"},
+    {"source_id": "src_synth-cobalt-thread-a", "kind": "community_language", "text": "Fine, thanks", "observation_ref": "private://synthetic/observation/obs-18"},
+    {"source_id": "src_synth-cobalt-thread-a", "kind": "community_language", "text": "Fine, thanks", "observation_ref": "private://synthetic/observation/obs-19"},
+    {"source_id": "src_synth-cobalt-thread-b", "kind": "community_language", "text": "Spacer parade", "observation_ref": "private://synthetic/observation/obs-20"},
+    {"source_id": "src_synth-cobalt-thread-b", "kind": "community_language", "text": "Stack the sparks", "observation_ref": "private://synthetic/observation/obs-21"}
+  ],
+  "aliases": [
+    {
+      "creator_id": "cr_synth-amber",
+      "kind": "creator_wording",
+      "variant": "Stack those sparks",
+      "canonical": "Stack the sparks",
+      "review_ref": "private://synthetic/review/alias-sparks"
+    }
+  ]
+}

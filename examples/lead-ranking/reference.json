@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "k_values": [
+    3,
+    6,
+    9,
+    15
+  ],
+  "labels": [
+    {"creator_id": "cr_synth-amber", "kind": "creator_wording", "normalized_key": "stack the sparks", "relevant": true, "rationale": "Specific rally line suitable as a sticker for teaming up."},
+    {"creator_id": "cr_synth-amber", "kind": "creator_wording", "normalized_key": "okay, console", "relevant": false, "rationale": "Routine menu narration, even when repeated frequently."},
+    {"creator_id": "cr_synth-amber", "kind": "creator_wording", "normalized_key": "battery report", "relevant": false, "rationale": "Recurring chore callout with little expressive value."},
+    {"creator_id": "cr_synth-amber", "kind": "community_language", "normalized_key": "relay squirrels", "relevant": true, "rationale": "Playful community term for passing tasks back and forth."},
+    {"creator_id": "cr_synth-amber", "kind": "community_language", "normalized_key": "page loaded", "relevant": false, "rationale": "Status message with no specific voice."},
+    {"creator_id": "cr_synth-amber", "kind": "community_language", "normalized_key": "stack the sparks", "relevant": false, "rationale": "The annotation describes a thread echo, not a new community-authored joke or creator evidence."},
+    {"creator_id": "cr_synth-amber", "kind": "visual_moment", "normalized_key": "pocket salute", "relevant": true, "rationale": "Compact hand silhouette with a clear acknowledgement use."},
+    {"creator_id": "cr_synth-amber", "kind": "visual_moment", "normalized_key": "generic shrug", "relevant": false, "rationale": "Ordinary reaction with no distinct pose in the fixture annotations."},
+    {"creator_id": "cr_synth-cobalt", "kind": "creator_wording", "normalized_key": "stamp that orbit", "relevant": true, "rationale": "Distinctive short reaction for finishing a task."},
+    {"creator_id": "cr_synth-cobalt", "kind": "creator_wording", "normalized_key": "continue please", "relevant": false, "rationale": "Generic transition filler."},
+    {"creator_id": "cr_synth-cobalt", "kind": "community_language", "normalized_key": "spacer parade", "relevant": true, "rationale": "Invented community term for an overstuffed layout."},
+    {"creator_id": "cr_synth-cobalt", "kind": "community_language", "normalized_key": "fine, thanks", "relevant": false, "rationale": "Common reply without distinct editorial treatment."},
+    {"creator_id": "cr_synth-cobalt", "kind": "community_language", "normalized_key": "stack the sparks", "relevant": false, "rationale": "Unrelated mention in a Cobalt discussion, not evidence supporting Amber."},
+    {"creator_id": "cr_synth-cobalt", "kind": "visual_moment", "normalized_key": "toggle crown", "relevant": true, "rationale": "A readable playful coronation reaction; verify the obscured angle."},
+    {"creator_id": "cr_synth-cobalt", "kind": "visual_moment", "normalized_key": "fold-out moon badge", "relevant": true, "rationale": "Unusual single-occurrence prop with a strong silhouette. Worth review without recurrence."}
+  ]
+}

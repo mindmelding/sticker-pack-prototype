@@ -41,3 +41,7 @@ See [caption import](docs/caption-import.md) for authorized local inputs and the
 ## Community import
 
 See [community import](docs/community-import.md) for approved offline metadata intake.
+
+## Candidate lead ranking
+
+See [sticker lead ranking](docs/lead-ranking.md) for evidence-based review and the synthetic benchmark.
