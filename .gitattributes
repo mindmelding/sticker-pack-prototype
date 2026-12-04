@@ -1,0 +1,4 @@
+# These fixtures deliberately preserve raw malformed or CRLF bytes.
+tests/fixtures/captions/malformed_empty_cue.srt -text -diff
+tests/fixtures/captions/valid_bom_multiline.srt -text -diff
+tests/fixtures/captions/valid_bom_multiline.vtt -text -diff

@@ -1,0 +1,12 @@
+1
+00:00:00,500 --> 00:00:03,250
+>> Host: Welcome to the synthetic studio check.
+
+2
+00:00:03,500 --> 00:00:07,800
+>> Guest: First line of the reaction.
+Second line stays intact.
+
+3
+00:00:08,200 --> 00:00:11,050
+Note: 10:30 check-in works for everyone.

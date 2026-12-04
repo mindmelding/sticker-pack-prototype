@@ -1,0 +1,10 @@
+{
+  "segments": [
+    {
+      "id": 0,
+      "start": -1.0,
+      "end": 2.0,
+      "text": "SECRET_DO_NOT_LOG_WHISPER"
+    }
+  ]
+}

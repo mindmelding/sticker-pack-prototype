@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "text": "Welcome to the synthetic studio check. First line of the reaction. Second line stays intact. Note: 10:30 check-in works for everyone.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.5,
+      "end": 3.25,
+      "text": " Welcome to the synthetic studio check.",
+      "speaker": "Host",
+      "avg_logprob": -0.22,
+      "no_speech_prob": 0.03,
+      "compression_ratio": 1.15
+    },
+    {
+      "id": 1,
+      "start": 3.5,
+      "end": 7.8,
+      "text": " First line of the reaction.\nSecond line stays intact.",
+      "speaker": "Guest",
+      "avg_logprob": -0.31,
+      "no_speech_prob": 0.04,
+      "compression_ratio": 1.21
+    },
+    {
+      "id": 2,
+      "start": 8.2,
+      "end": 11.05,
+      "text": " Note: 10:30 check-in works for everyone.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.01,
+      "compression_ratio": 1.08
+    }
+  ]
+}
