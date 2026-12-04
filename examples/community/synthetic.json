@@ -1,0 +1,33 @@
+{
+  "authorization": {
+    "creator_id": "cr_demo-creator",
+    "status": "granted",
+    "scope": ["sticker_pack", "preview_only"],
+    "granted_at": "2025-01-01T00:00:00Z",
+    "expires_at": "2027-01-01T00:00:00Z",
+    "evidence_ref": "private://consent/demo-auth-001",
+    "allowed_providers": ["reddit", "discourse", "youtube", "export"],
+    "platform_terms_refs": {"reddit": "private://terms/reddit-review-001", "discourse": "private://terms/forum-review-001", "export": "private://terms/export-review-001"}
+  },
+  "items": [
+    {"provider": "reddit", "url": "https://www.reddit.com/r/demo/comments/abc123/synthetic_thread/?utm_source=x",
+     "approval": {"status": "granted", "scope": ["preview_only"], "granted_at": "2025-02-01T00:00:00Z", "evidence_ref": "private://consent/demo-a-001", "approver_role": "creator"},
+     "lineage": {"independent_lineage_id": "lin-1"}, "title": "SYNTHETIC TITLE MUST NOT APPEAR"},
+    {"provider": "reddit", "url": "https://old.reddit.com/r/demo/comments/abc123/synthetic_thread/def456/",
+     "approval": {"status": "granted", "scope": ["preview_only"], "granted_at": "2025-02-01T00:00:00Z", "evidence_ref": "private://consent/demo-a-001", "approver_role": "creator"},
+     "lineage": {"independent_lineage_id": "lin-1"}},
+    {"provider": "reddit", "url": "https://www.reddit.com/r/demo/comments/zzz999/synthetic_thread/",
+     "approval": {"status": "granted", "scope": ["preview_only"], "granted_at": "2025-02-01T00:00:00Z", "evidence_ref": "private://consent/demo-a-002", "approver_role": "moderator"},
+     "lineage": {"independent_lineage_id": "lin-2"}},
+    {"provider": "discourse", "origin": "approved_export", "private_ref": "private://exports/demo-forum-thread-7", "url": "https://forum.example.org/t/synthetic/7/3",
+     "approval": {"status": "granted", "scope": ["sticker_pack"], "granted_at": "2025-02-02T00:00:00Z", "evidence_ref": "private://consent/demo-b-001", "approver_role": "rights_reviewer"},
+     "lineage": {"independent_lineage_id": "lin-3"}, "text": "SYNTHETIC BODY MUST NOT APPEAR"},
+    {"provider": "youtube", "url": "https://www.youtube.com/watch?v=vid00000001",
+     "approval": {"status": "pending"}},
+    {"provider": "reddit", "url": "https://www.reddit.com/r/demo/comments/den777/synthetic/",
+     "approval": {"status": "denied"}},
+    {"provider": "export", "origin": "approved_export", "private_ref": "private://exports/demo-dm-1"},
+    {"provider": "other", "url": "https://elsewhere.example.net/p/1",
+     "approval": {"status": "granted", "scope": ["sticker_pack"], "granted_at": "2025-02-01T00:00:00Z", "evidence_ref": "private://consent/demo-c-001", "approver_role": "creator"}}
+  ]
+}

@@ -37,3 +37,7 @@ See [the data contract](docs/data-contract.md). Run `python3 -m unittest discove
 ## Caption import
 
 See [caption import](docs/caption-import.md) for authorized local inputs and the synthetic fixtures.
+
+## Community import
+
+See [community import](docs/community-import.md) for approved offline metadata intake.

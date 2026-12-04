@@ -1,0 +1,4 @@
+{"creator_id": "cr_demo-creator", "status": "granted", "scope": ["preview_only"],
+ "granted_at": "2025-01-01T00:00:00Z", "evidence_ref": "private://consent/demo-auth-002",
+ "allowed_providers": ["reddit", "youtube"], "applies_to_listed_items": true,
+ "platform_terms_refs": {"reddit": "private://terms/reddit-review-001"}}
