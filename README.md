@@ -49,3 +49,7 @@ See [sticker lead ranking](docs/lead-ranking.md) for evidence-based review and t
 ## Local editorial review
 
 See [editorial review](docs/editorial-review.md) for the synthetic review workflow and approval gate.
+
+## Xcode sticker asset export
+
+See [sticker export](docs/sticker-export.md) for the offline synthetic demo and macOS integration steps.
